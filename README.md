@@ -24,6 +24,32 @@
 
 > 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
+## 目录说明
+
+| 目录 | 用途 |
+|---|---|
+| `garden-enclosure/` | 工具子目录：`verify_drop.py`（SMART + SHA-256 校验并写台账） |
+| `docs/` | 立项说明书、结项报告、专利立项论文、HAMR 采购验收清单 |
+| `templates/` | 预注册模板、阶段门评审表 |
+| `patents/` | 发明专利说明书草案 |
+| `ledger/` | 追加式台账：每条判定的五态结论与原始文件哈希，只追加不改写 |
+
+## 复现命令
+
+```bash
+# 语法与台账自检（与 CI 一致）
+python3 -m compileall -q .
+
+# 对任意镜像文件做一次完整性校验（会追加一行台账，先用副本试跑）
+cp ledger/ledger.csv /tmp/ledger.csv
+python3 garden-enclosure/tools/verify_drop.py --image /tmp/img.bin \
+  --project G1 --batch E3 --device-id SSD-001 --prereg test --operator tester \
+  --ledger /tmp/ledger.csv
+```
+
+**未在本机验证**：
+- 真实跌落/温循判据需要 SMART 可用块设备（`--device`）与真机批次；本机只用普通文件跑通了校验与写账路径，仪器侧结果记 **NOT_VERIFIED**。
+
 ## 🔗 关联项目
 
 | 项目 | 关系 |
