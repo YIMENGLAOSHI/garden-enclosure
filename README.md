@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 28 次提交 · **千界花园 G1 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-enclosure/commits/main) · **千界花园 G1 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 给现成商用 USB/M.2 存储设备做**可拆换复合外壳**：抗摔、可控温、可拆卸迭代；不造存储芯片。
 
@@ -54,8 +54,8 @@ python3 garden-enclosure/tools/verify_drop.py --image /tmp/img.bin \
 
 | 项目 | 关系 |
 |---|---|
-| [garden-stage-gate](https://github.com/yimeng2026/garden-stage-gate) | 预注册模板来源 |
-| [garden-forecast-null](https://github.com/yimeng2026/garden-forecast-null) | 预测基线 |
-| [garden-archive-decision](https://github.com/yimeng2026/garden-archive-decision) | 选型上游 |
+| [garden-stage-gate](https://github.com/YIMENGLAOSHI/garden-stage-gate) | 预注册模板来源 |
+| [garden-forecast-null](https://github.com/YIMENGLAOSHI/garden-forecast-null) | 预测基线 |
+| [garden-archive-decision](https://github.com/YIMENGLAOSHI/garden-archive-decision) | 选型上游 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
